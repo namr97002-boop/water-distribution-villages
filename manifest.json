@@ -1,0 +1,11 @@
+{
+  "name": "نظام السوفعي",
+  "short_name": "السوفعي",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0077b6",
+  "theme_color": "#0077b6",
+  "icons": [
+    { "src": "https://img.icons8.com/color/192/000000/water.png", "sizes": "192x192", "type": "image/png" }
+  ]
+}
